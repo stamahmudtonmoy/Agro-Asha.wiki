@@ -26,6 +26,6 @@ Actions
 | Create Trello board       |         MT	       |25/06/2025 |
 | Create GitHub repository  |         MT	       |25/06/2025 |
 |  Create a Discord server  |         MT               |25/06/2025 |
-|    SRS and user story     |     MT, RH, AKR	       |03/06/2025 |
-|Research Coding Standards  |         MT               |25/06/2025 |
-|    Documentation Tool     |       RH, AKR            |25/06/2025 |
+|    SRS and user story     |     MT, RH, AKR	       |03/07/2025 |
+|Research Coding Standards  |         MT               |10/07/2025 |
+|    Documentation Tool     |       RH, AKR            |10/07/2025 |
