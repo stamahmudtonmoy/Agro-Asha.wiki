@@ -93,6 +93,9 @@ Key Features:
 **BuyerRole**:
 * Buyers can create accounts, browse products listed by farmers, and purchase items directly.
 
+**AdminRole**:
+* Admins can manage user accounts (Farmers and Buyers).
+
 ### 2.2 User Needs
 Farmers and sellers often face challenges in expanding their market reach beyond their local areas due to limited access, which can result in fewer sales opportunities and reduced profitability. This platform offers distinct advantages for both farmers and buyers. Farmers can utilize the site to display their products and tap into a broader customer base. By creating profiles, sharing images, detailed descriptions, and information about their farming methods, they can attract more customers and build a solid reputation for their high-quality goods. On the buyer's side, the platform simplifies the process of finding and connecting with local farmers. Users can search for specific items, compare prices, and read feedback from other customers, helping them make well-informed purchasing choices while supporting local growers. Additionally, features such as online ordering and delivery options add to the convenience, allowing buyers to access fresh produce directly from farmers with ease.
 Overall, this platform provides a bridge between farmers and buyers, encouraging local agriculture and strengthening the sense of community.
