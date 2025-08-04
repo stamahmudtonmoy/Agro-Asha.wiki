@@ -17,6 +17,7 @@ Actions
 * Research about Architectural Design Pattern. 
 * Research about Unit Testing Tool "Jest".
 * Research on UI Designing.
+* Create UI Design framework for selected functions.
 * Coding for selected functions.
 
  
@@ -26,6 +27,7 @@ Actions
 |Research on Architectural Design Pattern                            |          RH	        |05/08/2025 |
 |Research on Unit Testing Tool "Jest"                                |          MT	        |05/08/2025 |
 |Research on UI Design                                               |         	AKR             |05/08/2025 |
+|Create UI Design framework for selected functions                   |         	MT              |05/08/2025 |
 |Coding for "Registration and Login" function                        |        	RH              |12/08/2025 |
 |Coding for "Adding products" function                               |          MT	        |12/08/2025 |
 |Coding for "Cart and User Profile" function                         |          AKR	        |12/08/2025 |
